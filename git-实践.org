@@ -18,7 +18,7 @@ git clone http://url:port/user/project.git
 
 3.基于当前本地分支(master)创建本地的 develop 分支 ==> *仓库负责人操作*
 #+BEGIN_SRC bash
-git branch develop <==> git checkout -b develop master # <==> 表示左右两边的意思等同
+git branch develop # 等同于 git checkout -b develop master
 #+END_SRC
 
 4.将本地 develop 分支推到远程(然后远程会有两个分支: master 和 develop) ==> *仓库负责人操作*
@@ -33,12 +33,12 @@ git checkout -b anxin develop
 
 6.本地开发 & 提交代码 ==> ~开发人员操作~
 #+BEGIN_SRC bash
-git commit -a -m "xxx" <==> git add . & git commit -m "xxx" # <==> 表示左右两边的意思等同
+git commit -a -m "xxx" # 等同于 git add . & git commit -m "xxx"
 #+END_SRC
 
 7.从远程 develop 分支拉取代码(pull 等同于先 fetch, 再与当前分支合并) ==> ~开发人员操作~
 #+BEGIN_SRC bash
-git pull origin develop <==> git fetch origin develop & git merge anxin # <==> 表示左右两边的意思等同
+git pull origin develop # 等同于 git fetch origin develop & git merge anxin
 #+END_SRC
 
 8.基于当前本地 feature 分支向远程的 develop 分支推送代码 ==> ~开发人员操作~
